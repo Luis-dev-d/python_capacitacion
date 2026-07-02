@@ -1,11 +1,12 @@
 from dataclasses import dataclass
 
+
 @dataclass
 class Order:
     id: int
     items: list[str]
     total: float
-
+    # total: int
 
     def __eq__(self, other):
         return self.total == other.total
